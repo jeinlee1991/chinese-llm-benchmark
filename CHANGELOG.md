@@ -1,4 +1,6 @@
 ## 最近更新
+- [2026/12/8] v5.13.8版本
+  - 新增大模型：ernie-5.5-flash-preview、glm-5.4、minimax-m4、step-5
 - [2026/11/27] v5.13.7版本
   - 新增大模型：gemini-4-hydrogen、gemini-4-neon
 - [2026/11/20] v5.13.6版本
