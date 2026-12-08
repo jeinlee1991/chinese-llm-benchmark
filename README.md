@@ -1,5 +1,8 @@
 
 # 非线智能 NoneLinear - ReLE评测：中文AI大模型能力评测（持续更新）
+
+[![Listed on TakoAPI](https://img.shields.io/badge/Listed%20on-TakoAPI-7c3aed)](https://takoapi.com/agents/jeinlee1991-chinese-llm-benchmark)
+
 - ReLE （**R**eally R**e**liable **L**ive **E**valuation for LLM），原名CLiB
 - 目前已囊括428个大模型，覆盖chatgpt、gpt-6.2、谷歌gemini-4、Claude-5.5、grok-4.7、文心ernie-5.5、qwen4-max、商汤senseChat等商用模型，
 以及hy4、step-5、kimi-k3.1、MiniMax-M4、deepseek-v4、Qwen4、llama4、智谱GLM-5.4、mimo-v2.6、LongCat、gemma4、mistral等开源大模型。
