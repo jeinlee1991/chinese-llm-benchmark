@@ -61,6 +61,8 @@
 - [Cite Us](#如何引用-ReLE-评测Cite-Us)
 
 # 最近评测更新
+- [2026/12/15] v5.13.9版本
+  - 新增大模型：deepseek-v4.1-flash-1214
 - [2026/12/8] v5.13.8版本
   - 新增大模型：ernie-5.5-flash-preview、glm-5.4、minimax-m4、step-5
 - [2026/11/27] v5.13.7版本
